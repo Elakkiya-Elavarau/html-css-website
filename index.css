@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: capitalize;
+    text-decoration: none;
+     
+}
+header .parent{
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 2px 2px 1px 1px ;
+    height: 100px;
+    align-items: center;
+    font-size:large;
+
+}
+ 
+#togg{
+    display: none;
+}
+
+  .fa-bars{
+    font-size: larger;
+    color: #333;
+    border: 2px solid rgba(0, 0,0, 0.3);
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px;
+    width: 50px;
+    margin-left: 40px;
+   
+ }
+ .parent img{
+    height: 80px;
+    width: 80px;
+    border-radius: 100px;
+    margin-left: 3%;
+    
+    
+ }
+
+.navbar{
+    /* color: pink; */
+    list-style: none;
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 5px;
+}
+.navbar a{
+    margin-right: 50px;
+   
+    text-decoration: none;
+    color: rgb(31, 32, 32);
+}
+ .parent .icons {
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-left: 10px;
+    
+
+}
+.icons a{
+    color: black;
+}
+.icons a:hover{
+    color: red;
+}
+
+input{
+    height: 50px;
+    width: 200px;
+    margin-left: 50px  5px;
+    border-radius: 8px;
+    
+}
+.logo{
+    color: rgb(252, 55, 186);
+    font-size:xx-large;
+}
+
+.navbar a:hover{
+    color:rgb(250, 7, 88);
+}
+
+.scroll{
+    position: relative;
+    display: flex;
+    height: 130px;
+    border-width: 100px;
+    border-radius: 100px;
+    justify-content: space-around;
+    padding: 5px 5px;
+    text-align: center;
+}
+.links{
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    color: blue;
+}
+.cake{
+     position: relative;
+   
+    height: 100px;
+    width: 100px;
+    color: blue;
+}
+.flower{
+     height: 100px;
+    width: 80px; 
+    color: blue;
+}
+.plant{
+     height: 100px;
+    width: 100px; 
+    color: blue;
+}
+.anniversary{
+     height: 100px;
+    width: 100px;
+    color: blue; 
+}
+
+.hamber{
+     height: 100px;
+    width: 100px; 
+    color: blue;
+}
+.bestseller{
+     height: 100px;
+    width: 100px;
+    color: blue; 
+} 
+
+
+ .home{
+    padding: 200px;
+    font-size: larger;
+    overflow-wrap: break-word;
+
+ }
+ 
+
+  .home{
+    display: flex;
+    align-items: center;
+    background-image: url(https://cdn.pixabay.com/photo/2022/05/09/18/31/bridal-bouquet-7185332_1280.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    min-height: 100vh;
+  }
+  .home .content{
+    max-width: 500px;
+    
+  }
+  .home .content h1{
+    font-size:3.5rem;
+    line-height: 50px;
+    color: black;
+    
+  } 
+  .home .content span{
+     font-size:xx-large;
+    line-height: 100px;
+    color: rgb(216, 56, 82);
+   
+  }
+  .home .content p{
+     font-size: 200;
+  
+    color: rgb(54, 52, 52);
+  
+}
+.btn{
+    display: inline-block;
+    margin-top: 50px;
+    text-align: center;
+    border-radius: 30px;
+    background: #000000;
+    color: #fff;
+    padding: 20px;
+    cursor: pointer;
+    font-size: 20px;
+    width: 200px;
+    
+
+}
+.btn:hover{
+    background-color: rgb(216, 56, 82);
+}
+
+section{
+padding: 2px 8%;
+
+}
+
+.heading{
+    text-align: center;
+    font-size: 3rem;
+    color:#000000;
+    padding: 1rem;
+    margin: 2rem 0;
+    background: rgb(251, 225, 229);
+}
+.heading span{
+    color: rgb(251, 61, 92);
+}
+.about .row{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    /* flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem; */
+}
+ .container{
+    flex: 1 1 40rem; 
+    position: relative;
+
+}
+.container video{
+    height: 500px;
+    width: 700px;
+    border: 1.5px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px 1px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+.container h3{
+    position: absolute;
+    font-size: 3rem;
+    top: 250px;
+    width: 700px;
+    transform: translateY(-50%);
+    padding: 10px 20px;
+   
+    background: #d1cfcf;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+
+.content{
+    flex: 1 1 40rem;
+}
+.content h3{
+    font-size: 3rem;
+    color: #333;
+}
+.content p{
+    font-size: 1.5rem;
+    color: #616060;
+    padding: 1.5rem 0;
+    padding-top: 1rem ;
+    line-height: 1.5rem;
+}
+.content .btn{
+    margin-left: 120px;
+    margin-bottom: 70px;
+}
+
+
+.icons-cont{
+    background: #eee;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+.icons-cont .icons{
+    background: #fff;
+    border: 1px solid rgba(0,0, 0, 0.1);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex:1 1 10rem;
+}
+.icons-cont .icons a{
+     font-size: 2rem;
+    
+}
+.icons-cont .info h3{
+    color: #333;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+}
+.icons-cont .info span{
+    color:#555;
+   
+    font-size: 1.3rem;
+}
+
+.products .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+   
+}
+.products .box-container .box{
+    flex: 1 1 10rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0,0,0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    /* object-fit: cover; */
+    position: relative;
+}
+.products .box-container .box .discount{
+    position: absolute;
+    top: 10px; left: 10px;
+    padding: 17px 10px;
+    font-size: 2rem;
+    color: rgb(255, 50, 85);
+    background: rgba(255,51,153,.05);
+    z-index: 1;
+    border-radius: 15px;
+
+}
+.image{
+    position: relative;
+    text-align: center;
+    padding-top: 70px;
+    overflow: hidden;
+
+}
+.image img{
+    height: 25rem;
+  
+}
+.image img:hover{
+   transform: scale(1.1);
+}
+.box .image .icons{
+    position: absolute;
+    bottom: -7rem; left: 0; right: 0;
+    display: flex;
+}
+.box:hover .image .icons{
+    bottom: 0;
+}
+.image .icons a{
+    height: 50px;
+    line-height: 50px;
+    font-size: larger;
+    width: 50%;
+    background: rgb(243, 107, 130);
+    color: #fff;
+}
+.image .icons .cart-btn{
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+    width: 100%;
+    
+}
+.image .icons a:hover{
+    background: #333;
+}
+
+.products .content{
+    padding: 10px;
+    text-align: center;
+
+}
+.products .content h3{
+    font-size: 2rem;
+    color: #333;
+}
+.products .content .price{
+    font-size: 1.5rem;
+    color: rgb(252, 52, 85);
+    font-weight: bolder;
+    padding-top: 4px;
+
+}
+.products .content .price span{
+    font-size:1rem;
+    color: #565555;
+    font-weight: lighter;
+    text-decoration: line-through;
+}
+
+.review .box-contain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.boxx{
+    flex: 1 1 10rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+    border-radius: 15px;
+    padding: 3rem 2rem;
+    position: relative;
+}
+.boxx .stars i{
+    color: rgb(247, 102, 127);
+    font-size: 2rem;
+}
+.boxx  p{
+    color: rgb(0, 0, 0);
+    font-size: 1.5rem;
+    line-height: 1.5;
+    padding-top: 2rem;
+}
+.boxx .user{
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+}
+.boxx .fa-quote-right{
+    position: absolute;
+    bottom: 3rem; right: 3rem;
+    font-size: 6rem;
+    color: #eee;
+}
+.boxx .user img{
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+    object-fit: cover;
+    margin-right: 1rem;
+
+}
+.contact .row{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 1rem;
+}
+.contact .row form{
+    flex: 1 1 20rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .1);
+    border: 1px solid rgba(0, 0, 0, .1);
+    background: #fff;
+    width: 200px;
+    border-radius: 10px;
+    line-break :normal;
+}
+.contact .row form .box{
+    padding: 0.5rem;
+    font-size: 1rem;
+    color: #333;
+    text-transform: none;
+    border-radius: 8px;
+    border: 1px solid;
+    margin: .5rem 0;
+    width: 600px;
+}
+.btween{
+    display: flex;
+    text-align: center;
+    background-color: #000000;
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    height: 70px;
+    width: 300px;
+    border-radius: 40px;
+}
+.btween:hover{
+    color: rgb(251, 81, 109);
+}
+.contact .row form .box:focus{
+    border-color: pink;
+}
+.contact .row form textarea{
+    height: 15rem;
+    resize: none;
+
+}
+.contact .row .image{
+    display: flex;
+    flex:1 1 10rem
+}
+
+.selectn {
+     position: relative; 
+     /* z-index: 2; */
+     width: 100px;
+     display: flex;
+     top: 2px;
+}
+.selec{
+     position: relative; 
+     /* z-index: 2; */
+     width: 100px;
+     display: flex;
+     top: 1px;
+}
+.background{
+    position: relative; 
+     /* z-index: 2; */
+     width: 100px;
+     display: flex;
+     top: 1px;
+    
+}
+.footer{
+    background-color: #000000;
+}
+.boxcontain{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 50px;
+    
+}
+.boex{
+    flex:1 1 10rem;
+}
+.boex h3{
+      display: grid;
+    justify-content:center;
+    color: #ffffff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+.boex a{
+    display: grid;
+    justify-content:center;
+    /* display: block; */
+    color: #fff2f2;
+    font-size: larger;
+    padding: 1rem 0;
+}
+.boex a:hover{
+    color: rgb(245, 93, 118);
+    text-decoration: underline;
+}
